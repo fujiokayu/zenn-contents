@@ -3,7 +3,7 @@ title: "セキュリティエンジニアが開発者のイベントに参加す
 emoji: "🤝"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["security", "セキュリティ", "community", "javascript"]
-published: false
+published: true
 ---
 
 :::message
