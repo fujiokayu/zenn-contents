@@ -6,6 +6,10 @@ topics: ["security", "セキュリティ", "community", "javascript"]
 published: false
 ---
 
+:::message
+この記事は [力強くブログを 108 記事アウトプットする日](https://connpass.com/search/?q=%E5%8A%9B%E5%BC%B7%E3%81%8F%E3%83%96%E3%83%AD%E3%82%B0%E3%82%92108%E8%A8%98%E4%BA%8B%E3%82%A2%E3%82%A6%E3%83%88%E3%83%97%E3%83%83%E3%83%88%E3%81%99%E3%82%8B&start_from=2026%2F12%2F01&start_to=2027%2F06%2F30&sort=) の成果物です。
+:::
+
 10 月の [Hokkaido JS](https://hokkaido-js.connpass.com/event/407987/) に参加しました。
 
 セキュリティエンジニアが開発者のイベントに参加する意義を改めて感じる機会となったので、少し書き残しておこうと思います。
